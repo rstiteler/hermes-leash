@@ -16,14 +16,23 @@ A Hermes Desktop plugin that puts you in control of what your agents can do. It 
 
 ## Install
 
-1. Download `plugin.js` from this repo.
-2. Create a folder named `leash` in your Hermes desktop plugins folder:
-   - Windows: `%LOCALAPPDATA%\hermes\desktop-plugins\leash\`
-   - macOS / Linux: `~/.hermes/desktop-plugins/leash/`
-3. Put `plugin.js` in that folder.
-4. In Hermes Desktop, press `Ctrl+K` (`Cmd+K` on Mac) and run **Reload desktop plugins**.
+In a terminal:
 
-**Leash** shows up in the left sidebar.
+```
+hermes plugins install rstiteler/hermes-leash --enable
+```
+
+Then in Hermes Desktop press `Ctrl+K` (`Cmd+K` on Mac) and run **Reload desktop plugins**. **Leash** shows up in the left sidebar.
+
+## Updates
+
+Hermes checks installed plugins for updates on its own. To update right away:
+
+```
+hermes plugins update leash
+```
+
+To have Hermes apply updates automatically, see `hermes plugins auto-update --help`. After an update, reload desktop plugins.
 
 ## Know the limits
 

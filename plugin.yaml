@@ -1,0 +1,14 @@
+manifest_version: 1
+name: leash
+label: Leash
+version: "1.0.0"
+description: "Switches, presets, pause and outside-change alerts for what your Hermes agents can do, in a Desktop sidebar page."
+author: rstiteler
+license: MIT
+homepage: https://github.com/rstiteler/hermes-leash
+kind: standalone
+requires_hermes: ">=0.22.1"
+provides_tools: []
+provides_hooks: []
+provides_middleware: []
+requires_env: []
