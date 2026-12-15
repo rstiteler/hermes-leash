@@ -1,0 +1,37 @@
+# Leash
+
+A Hermes Desktop plugin that puts you in control of what your agents can do. It adds a **Leash** page to the sidebar with real switches for every Hermes profile on your machine.
+
+## What it does
+
+- **One column per profile.** Leash reads your Hermes profiles and shows each as a column (up to 6).
+- **Leash length.** Short, Standard or Long sets several tools at once for an agent, after you confirm.
+- **Shell approvals.** For each agent, choose Ask every time, Ask when risky, or Never ask.
+- **Tool switches.** Turn shell, files, Python, mouse and keyboard control, web, browser, connected accounts, agent messaging, memory, skills, scheduled jobs, helper agents and kanban on or off. Any other toolsets appear under "Other tools."
+- **Scheduled jobs.** Pause or resume each job.
+- **Pause everything.** Turns off risky tools for every agent, pauses scheduled jobs and makes every command ask. Resume restores exactly what was on before.
+- **Outside-change alerts.** If something changes these settings without going through Leash (including an agent), you get a notice with "Undo these changes" or "Keep them," plus a status-bar badge.
+- **Standing rules.** A place to write the things your agents must never do.
+- **Log.** Every change made through Leash, with a timestamp.
+
+## Install
+
+1. Download `plugin.js` from this repo.
+2. Create a folder named `leash` in your Hermes desktop plugins folder:
+   - Windows: `%LOCALAPPDATA%\hermes\desktop-plugins\leash\`
+   - macOS / Linux: `~/.hermes/desktop-plugins/leash/`
+3. Put `plugin.js` in that folder.
+4. In Hermes Desktop, press `Ctrl+K` (`Cmd+K` on Mac) and run **Reload desktop plugins**.
+
+**Leash** shows up in the left sidebar.
+
+## Know the limits
+
+- Changes save to each profile's settings and apply to **new** chats. Chats already open keep their tools until you start a new one.
+- Standing rules are only instructions. Hermes doesn't hard-block them, so copy them into each agent's `SOUL.md`. The switches are the real control.
+- An agent with shell or mouse-and-keyboard access could still change settings around Leash. Leash flags that as an outside change but can't prevent it. The Standard preset turns mouse control off, which closes the easiest path.
+- Leash state (baseline, pause snapshot, rules, log) is stored per machine by Hermes plugin storage. Nothing leaves your computer.
+
+## License
+
+MIT
