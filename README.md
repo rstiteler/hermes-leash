@@ -22,7 +22,7 @@ In a terminal:
 hermes plugins install rstiteler/hermes-leash --enable
 ```
 
-Then in Hermes Desktop press `Ctrl+K` (`Cmd+K` on Mac) and run **Reload desktop plugins**. **Leash** shows up in the left sidebar.
+Then in Hermes Desktop, open **Settings → Plugins**, find **Leash** and switch it on. Hermes installs plugins from GitHub turned off in the app until you enable them. **Leash** then shows up in the left sidebar with a shield icon.
 
 ## Updates
 
